@@ -3,7 +3,7 @@
 
 package:
   name: r-pegas
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c31abe250efdb86c21753498d7ca52ef8c1b099fa485821941d0c1286fb01673
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
